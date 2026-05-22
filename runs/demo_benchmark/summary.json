@@ -1,0 +1,1891 @@
+{
+  "overall": {
+    "n_episodes": 100,
+    "agreement_rate": 1.0,
+    "rounds_ci": {
+      "mean": 3.58,
+      "ci_low": 2.75475,
+      "ci_high": 4.56525
+    },
+    "social_welfare_ci": {
+      "mean": 4.614954020797564,
+      "ci_low": 4.051833373264913,
+      "ci_high": 5.1598476408856255
+    },
+    "gini_ci": {
+      "mean": 0.031064876785335302,
+      "ci_low": 0.024612143139857993,
+      "ci_high": 0.03788348607159688
+    },
+    "pareto_efficiency_ci": {
+      "mean": 0.9788003445315391,
+      "ci_low": 0.9723234153451853,
+      "ci_high": 0.9848695680240549
+    },
+    "nash_distance_ci": {
+      "mean": 0.12352996970020783,
+      "ci_low": 0.09287470858156979,
+      "ci_high": 0.16008089179298612
+    }
+  },
+  "by_group": {
+    "columns": [
+      "protocol",
+      "info_condition",
+      "deadline_type",
+      "scenario_id"
+    ],
+    "rows": [
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "complete",
+          "deadline_type": "hard",
+          "scenario_id": "S013_alternating_offers_complete_hard_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.696273751445505,
+            "ci_low": 4.608857813226154,
+            "ci_high": 4.783689689664856
+          },
+          "gini_ci": {
+            "mean": 0.017648323162159918,
+            "ci_low": 0.017166138897471983,
+            "ci_high": 0.018130507426847853
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9634234998489496,
+            "ci_low": 0.946116205664865,
+            "ci_high": 0.9807307940330342
+          },
+          "nash_distance_ci": {
+            "mean": 0.08178754071677995,
+            "ci_low": 0.04308725441457999,
+            "ci_high": 0.1204878270189799
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "incomplete",
+          "deadline_type": "hard",
+          "scenario_id": "S009_alternating_offers_incomplete_hard_A3_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.5,
+            "ci_low": 1.0,
+            "ci_high": 2.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.4399929529614144,
+            "ci_low": 2.309833828988395,
+            "ci_high": 2.5701520769344337
+          },
+          "gini_ci": {
+            "mean": 0.07873902335616911,
+            "ci_low": 0.04827422309691842,
+            "ci_high": 0.1092038236154198
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9353666922048725,
+            "ci_low": 0.9282740667005326,
+            "ci_high": 0.9424593177092123
+          },
+          "nash_distance_ci": {
+            "mean": 0.32291711737011364,
+            "ci_low": 0.16762491333533472,
+            "ci_high": 0.47820932140489253
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "incomplete",
+          "deadline_type": "hard",
+          "scenario_id": "S025_alternating_offers_incomplete_hard_A10_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "incomplete",
+          "deadline_type": "none",
+          "scenario_id": "S036_alternating_offers_incomplete_none_A10_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 8.287867321614799,
+            "ci_low": 7.805618854510642,
+            "ci_high": 8.770115788718956
+          },
+          "gini_ci": {
+            "mean": 0.061314167244597484,
+            "ci_low": 0.053449949823759946,
+            "ci_high": 0.06917838466543502
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9221084482147902,
+            "ci_low": 0.8725524407831161,
+            "ci_high": 0.9716644556464643
+          },
+          "nash_distance_ci": {
+            "mean": 0.24631471412621747,
+            "ci_low": 0.08960485889789624,
+            "ci_high": 0.4030245693545387
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "incomplete",
+          "deadline_type": "none",
+          "scenario_id": "S040_alternating_offers_incomplete_none_A2_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 6.5,
+            "ci_low": 4.0,
+            "ci_high": 9.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.753927244982305,
+            "ci_low": 1.728817836086451,
+            "ci_high": 1.7790366538781588
+          },
+          "gini_ci": {
+            "mean": 0.012021220563212087,
+            "ci_low": 0.005990856867166494,
+            "ci_high": 0.01805158425925768
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9661070442038087,
+            "ci_low": 0.9600448082634718,
+            "ci_high": 0.9721692801441455
+          },
+          "nash_distance_ci": {
+            "mean": 0.1389961861104143,
+            "ci_low": 0.12619317210246686,
+            "ci_high": 0.1517992001183618
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S008_alternating_offers_incomplete_soft_A3_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 4.5,
+            "ci_low": 3.0,
+            "ci_high": 6.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.423383051983254,
+            "ci_low": 2.404347593864969,
+            "ci_high": 2.4424185101015388
+          },
+          "gini_ci": {
+            "mean": 0.0745164159689935,
+            "ci_low": 0.06199171646994284,
+            "ci_high": 0.08704111546804416
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9612292440576693,
+            "ci_low": 0.9534973529709083,
+            "ci_high": 0.9689611351444304
+          },
+          "nash_distance_ci": {
+            "mean": 0.36894224403280096,
+            "ci_low": 0.32986401384943037,
+            "ci_high": 0.4080204742161715
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S004_alternating_offers_uncertain_hard_A3_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.5471671195734857,
+            "ci_low": 2.4124087240341314,
+            "ci_high": 2.68192551511284
+          },
+          "gini_ci": {
+            "mean": 0.06665885749324751,
+            "ci_low": 0.055882938124674375,
+            "ci_high": 0.07743477686182065
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9665929181363703,
+            "ci_low": 0.9450970569923138,
+            "ci_high": 0.9880887792804267
+          },
+          "nash_distance_ci": {
+            "mean": 0.245154028624184,
+            "ci_low": 0.17504272358344203,
+            "ci_high": 0.315265333664926
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S017_alternating_offers_uncertain_hard_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.5,
+            "ci_low": 2.0,
+            "ci_high": 3.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.8256909993985513,
+            "ci_low": 3.8217907183528927,
+            "ci_high": 3.82959128044421
+          },
+          "gini_ci": {
+            "mean": 0.11233200408465704,
+            "ci_low": 0.10880268360474776,
+            "ci_high": 0.11586132456456633
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9043026006591213,
+            "ci_low": 0.8898931498548613,
+            "ci_high": 0.9187120514633813
+          },
+          "nash_distance_ci": {
+            "mean": 0.4943194107471559,
+            "ci_low": 0.4695524225378069,
+            "ci_high": 0.519086398956505
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S020_alternating_offers_uncertain_hard_A10_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 7.967671507454234,
+            "ci_low": 7.923463430537299,
+            "ci_high": 8.01187958437117
+          },
+          "gini_ci": {
+            "mean": 0.09492801682480179,
+            "ci_low": 0.08533795663638899,
+            "ci_high": 0.10451807701321458
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9025761149869509,
+            "ci_low": 0.8723233578709625,
+            "ci_high": 0.9328288721029392
+          },
+          "nash_distance_ci": {
+            "mean": 0.6077325100755864,
+            "ci_low": 0.5839957078933965,
+            "ci_high": 0.6314693122577761
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S050_alternating_offers_uncertain_hard_A5_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.0,
+            "ci_low": 2.0,
+            "ci_high": 2.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.788640786019784,
+            "ci_low": 3.7828030051651074,
+            "ci_high": 3.7944785668744605
+          },
+          "gini_ci": {
+            "mean": 0.11312022215653694,
+            "ci_low": 0.11152544865839231,
+            "ci_high": 0.11471499565468157
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9266998154332526,
+            "ci_low": 0.9248112978498503,
+            "ci_high": 0.9285883330166549
+          },
+          "nash_distance_ci": {
+            "mean": 0.30815914539730815,
+            "ci_low": 0.30509770838285344,
+            "ci_high": 0.3112205824117629
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "none",
+          "scenario_id": "S011_alternating_offers_uncertain_none_A2_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 10.5,
+            "ci_low": 4.0,
+            "ci_high": 17.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.5862175553577431,
+            "ci_low": 1.4137436495485134,
+            "ci_high": 1.7586914611669728
+          },
+          "gini_ci": {
+            "mean": 0.036592856721127776,
+            "ci_low": 0.030863830327581887,
+            "ci_high": 0.042321883114673664
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.8917120239000654,
+            "ci_low": 0.8231174216076037,
+            "ci_high": 0.9603066261925272
+          },
+          "nash_distance_ci": {
+            "mean": 0.20188449426126787,
+            "ci_low": 0.05613490757487302,
+            "ci_high": 0.3476340809476627
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "none",
+          "scenario_id": "S034_alternating_offers_uncertain_none_A2_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.0,
+            "ci_low": 2.0,
+            "ci_high": 2.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "none",
+          "scenario_id": "S046_alternating_offers_uncertain_none_A5_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.5,
+            "ci_low": 1.0,
+            "ci_high": 4.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.8094620865911866,
+            "ci_low": 3.7181246071448997,
+            "ci_high": 3.900799566037473
+          },
+          "gini_ci": {
+            "mean": 0.10624380884173124,
+            "ci_low": 0.10566697982519346,
+            "ci_high": 0.10682063785826901
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9805794945854472,
+            "ci_low": 0.9794023001780556,
+            "ci_high": 0.9817566889928389
+          },
+          "nash_distance_ci": {
+            "mean": 0.3778463289003389,
+            "ci_low": 0.32517587701885636,
+            "ci_high": 0.4305167807818215
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "soft",
+          "scenario_id": "S006_alternating_offers_uncertain_soft_A3_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.85,
+            "ci_low": 2.7,
+            "ci_high": 3.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9500000000000001,
+            "ci_low": 0.9000000000000001,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.08660254037844378,
+            "ci_low": 0.0,
+            "ci_high": 0.17320508075688756
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "soft",
+          "scenario_id": "S026_alternating_offers_uncertain_soft_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.5,
+            "ci_low": 1.0,
+            "ci_high": 4.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.1415856739809005,
+            "ci_low": 3.9792139139964484,
+            "ci_high": 4.303957433965353
+          },
+          "gini_ci": {
+            "mean": 0.06602992917398831,
+            "ci_low": 0.016759319723180788,
+            "ci_high": 0.11530053862479583
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9652633416081363,
+            "ci_low": 0.9544093148632807,
+            "ci_high": 0.9761173683529919
+          },
+          "nash_distance_ci": {
+            "mean": 0.4320682326189728,
+            "ci_low": 0.2703856088361417,
+            "ci_high": 0.5937508564018039
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "uncertain",
+          "deadline_type": "soft",
+          "scenario_id": "S030_alternating_offers_uncertain_soft_A10_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.0,
+            "ci_low": 2.0,
+            "ci_high": 2.0
+          },
+          "social_welfare_ci": {
+            "mean": 7.433419195585241,
+            "ci_low": 7.3659871204690095,
+            "ci_high": 7.500851270701474
+          },
+          "gini_ci": {
+            "mean": 0.09581200753029462,
+            "ci_low": 0.08844649239944369,
+            "ci_high": 0.10317752266114555
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9618445641805382,
+            "ci_low": 0.9573275697870529,
+            "ci_high": 0.9663615585740234
+          },
+          "nash_distance_ci": {
+            "mean": 0.6598361708431704,
+            "ci_low": 0.6205971903790976,
+            "ci_high": 0.6990751513072432
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "complete",
+          "deadline_type": "hard",
+          "scenario_id": "S037_auction_complete_hard_A2_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 3.0,
+            "ci_low": 2.0,
+            "ci_high": 4.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.7906321857427088,
+            "ci_low": 1.7655295698163247,
+            "ci_high": 1.8157348016690926
+          },
+          "gini_ci": {
+            "mean": 0.008643734439288009,
+            "ci_low": 0.002568708951888432,
+            "ci_high": 0.014718759926687586
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.935451483879495,
+            "ci_low": 0.9352841440552504,
+            "ci_high": 0.9356188237037396
+          },
+          "nash_distance_ci": {
+            "mean": 0.12366925790772215,
+            "ci_low": 0.10216427404088577,
+            "ci_high": 0.14517424177455854
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "complete",
+          "deadline_type": "hard",
+          "scenario_id": "S045_auction_complete_hard_A2_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.930710922476433,
+            "ci_low": 1.8614218449528657,
+            "ci_high": 2.0
+          },
+          "gini_ci": {
+            "mean": 0.008249318272401163,
+            "ci_low": 0.0,
+            "ci_high": 0.016498636544802325
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.962104957370982,
+            "ci_low": 0.924209914741964,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.05359168323266385,
+            "ci_low": 0.0,
+            "ci_high": 0.1071833664653277
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "complete",
+          "deadline_type": "none",
+          "scenario_id": "S033_auction_complete_none_A10_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "complete",
+          "deadline_type": "none",
+          "scenario_id": "S049_auction_complete_none_A2_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.9199154778879555,
+            "ci_low": 1.8700295884392084,
+            "ci_high": 1.9698013673367023
+          },
+          "gini_ci": {
+            "mean": 0.008012979034801138,
+            "ci_low": 0.0076654004723655245,
+            "ci_high": 0.00836055759723675
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9750556199864759,
+            "ci_low": 0.9501112399729519,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.03527668052011412,
+            "ci_low": 0.0,
+            "ci_high": 0.07055336104022825
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "complete",
+          "deadline_type": "soft",
+          "scenario_id": "S042_auction_complete_soft_A3_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.0,
+            "ci_low": 3.0,
+            "ci_high": 3.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "hard",
+          "scenario_id": "S039_auction_incomplete_hard_A3_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.0,
+            "ci_low": 3.0,
+            "ci_high": 3.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "none",
+          "scenario_id": "S003_auction_incomplete_none_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.5,
+            "ci_low": 1.0,
+            "ci_high": 2.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.934529356565893,
+            "ci_low": 4.9025055828128785,
+            "ci_high": 4.966553130318907
+          },
+          "gini_ci": {
+            "mean": 0.004585860362831262,
+            "ci_low": 0.004533930122298191,
+            "ci_high": 0.0046377906033643335
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9931717486146792,
+            "ci_low": 0.9863434972293584,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.015268434265034327,
+            "ci_low": 0.0,
+            "ci_high": 0.030536868530068654
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "none",
+          "scenario_id": "S032_auction_incomplete_none_A10_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 20.0,
+            "ci_low": 20.0,
+            "ci_high": 20.0
+          },
+          "social_welfare_ci": {
+            "mean": 9.08518138632827,
+            "ci_low": 8.96707983842962,
+            "ci_high": 9.20328293422692
+          },
+          "gini_ci": {
+            "mean": 0.05000510246465695,
+            "ci_low": 0.04897729824627084,
+            "ci_high": 0.051032906683043056
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9876738643847971,
+            "ci_low": 0.9753477287695943,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0389786632921618,
+            "ci_low": 0.0,
+            "ci_high": 0.0779573265843236
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S001_auction_incomplete_soft_A3_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.0,
+            "ci_low": 2.0,
+            "ci_high": 2.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.986015669376606,
+            "ci_low": 2.986015669376606,
+            "ci_high": 2.986015669376606
+          },
+          "gini_ci": {
+            "mean": 0.0031221829067660245,
+            "ci_low": 0.0031221829067660245,
+            "ci_high": 0.0031221829067660245
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S021_auction_incomplete_soft_A3_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.0,
+            "ci_low": 3.0,
+            "ci_high": 3.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S035_auction_incomplete_soft_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 9.0,
+            "ci_low": 8.0,
+            "ci_high": 10.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.488527967106972,
+            "ci_low": 4.4494366265207725,
+            "ci_high": 4.527619307693172
+          },
+          "gini_ci": {
+            "mean": 0.04682351432474452,
+            "ci_low": 0.0441301969305421,
+            "ci_high": 0.04951683171894694
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.24107460166956585,
+            "ci_low": 0.10914125647015566,
+            "ci_high": 0.37300794686897604
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S047_auction_incomplete_soft_A2_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.9572886946303365,
+            "ci_low": 1.914577389260673,
+            "ci_high": 2.0
+          },
+          "gini_ci": {
+            "mean": 0.003396260691622466,
+            "ci_low": 0.0,
+            "ci_high": 0.006792521383244932
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9776763542753244,
+            "ci_low": 0.9553527085506487,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.03157040254544844,
+            "ci_low": 0.0,
+            "ci_high": 0.06314080509089688
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S007_auction_uncertain_hard_A2_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.0,
+            "ci_low": 2.0,
+            "ci_high": 2.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S016_auction_uncertain_hard_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 9.0,
+            "ci_low": 6.0,
+            "ci_high": 12.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.6430818575482515,
+            "ci_low": 4.505843639432607,
+            "ci_high": 4.780320075663895
+          },
+          "gini_ci": {
+            "mean": 0.037581479565688025,
+            "ci_low": 0.03334455884588161,
+            "ci_high": 0.04181840028549444
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9719211697871439,
+            "ci_low": 0.9438423395742879,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0627861730846211,
+            "ci_low": 0.0,
+            "ci_high": 0.1255723461692422
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S019_auction_uncertain_hard_A5_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 2.0,
+            "ci_low": 1.0,
+            "ci_high": 3.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.759065203845967,
+            "ci_low": 4.706871062097076,
+            "ci_high": 4.811259345594859
+          },
+          "gini_ci": {
+            "mean": 0.02135190148909072,
+            "ci_low": 0.018131068798400873,
+            "ci_high": 0.024572734179780564
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9883094629852969,
+            "ci_low": 0.9766189259705936,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.09791693379746116,
+            "ci_low": 0.09567559549490962,
+            "ci_high": 0.10015827210001273
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S041_auction_uncertain_hard_A10_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S048_auction_uncertain_hard_A5_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 5.0,
+            "ci_low": 5.0,
+            "ci_high": 5.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "soft",
+          "scenario_id": "S027_auction_uncertain_soft_A2_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.0,
+            "ci_low": 2.0,
+            "ci_high": 2.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "auction",
+          "info_condition": "uncertain",
+          "deadline_type": "soft",
+          "scenario_id": "S029_auction_uncertain_soft_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 6.5,
+            "ci_low": 6.0,
+            "ci_high": 7.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.5007892569857315,
+            "ci_low": 4.384420355985426,
+            "ci_high": 4.6171581579860375
+          },
+          "gini_ci": {
+            "mean": 0.04045294488093032,
+            "ci_low": 0.037356532131836984,
+            "ci_high": 0.043549357630023655
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9710013392753666,
+            "ci_low": 0.9420026785507332,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.15126635172700414,
+            "ci_low": 0.13674670567518551,
+            "ci_high": 0.1657859977788228
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "complete",
+          "deadline_type": "hard",
+          "scenario_id": "S023_mediated_complete_hard_A3_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.8753612916771836,
+            "ci_low": 2.8753612916771836,
+            "ci_high": 2.8753612916771836
+          },
+          "gini_ci": {
+            "mean": 0.023020537572655986,
+            "ci_low": 0.023020537572655986,
+            "ci_high": 0.023020537572655986
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "complete",
+          "deadline_type": "hard",
+          "scenario_id": "S024_mediated_complete_hard_A10_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 16.0,
+            "ci_low": 16.0,
+            "ci_high": 16.0
+          },
+          "social_welfare_ci": {
+            "mean": 9.064265199956225,
+            "ci_low": 9.064265199956225,
+            "ci_high": 9.064265199956225
+          },
+          "gini_ci": {
+            "mean": 0.06797222969902328,
+            "ci_low": 0.06797222969902328,
+            "ci_high": 0.06797222969902328
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "complete",
+          "deadline_type": "soft",
+          "scenario_id": "S028_mediated_complete_soft_A10_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 12.5,
+            "ci_low": 12.0,
+            "ci_high": 13.0
+          },
+          "social_welfare_ci": {
+            "mean": 8.858344412002568,
+            "ci_low": 8.790984031710032,
+            "ci_high": 8.925704792295104
+          },
+          "gini_ci": {
+            "mean": 0.05536451443437318,
+            "ci_low": 0.05503481264468335,
+            "ci_high": 0.05569421622406301
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9927688010258069,
+            "ci_low": 0.9855376020516138,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.022867058972323422,
+            "ci_low": 0.0,
+            "ci_high": 0.045734117944646845
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "complete",
+          "deadline_type": "soft",
+          "scenario_id": "S044_mediated_complete_soft_A2_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.9514662468893755,
+            "ci_low": 1.9514662468893755,
+            "ci_high": 1.9514662468893755
+          },
+          "gini_ci": {
+            "mean": 0.009838868670932088,
+            "ci_low": 0.009838868670932088,
+            "ci_high": 0.009838868670932088
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "incomplete",
+          "deadline_type": "hard",
+          "scenario_id": "S010_mediated_incomplete_hard_A5_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 5.0,
+            "ci_low": 5.0,
+            "ci_high": 5.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "incomplete",
+          "deadline_type": "hard",
+          "scenario_id": "S031_mediated_incomplete_hard_A2_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 1.9705991965650438,
+            "ci_low": 1.9476412855934568,
+            "ci_high": 1.9935571075366307
+          },
+          "gini_ci": {
+            "mean": 0.003767237826097669,
+            "ci_low": 0.0007105899951647121,
+            "ci_high": 0.006823885657030626
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9870766229716136,
+            "ci_low": 0.9741532459432272,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.01827641506520502,
+            "ci_low": 0.0,
+            "ci_high": 0.03655283013041004
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "incomplete",
+          "deadline_type": "hard",
+          "scenario_id": "S043_mediated_incomplete_hard_A3_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.8071863568567696,
+            "ci_low": 2.8071863568567696,
+            "ci_high": 2.8071863568567696
+          },
+          "gini_ci": {
+            "mean": 0.025590945790558317,
+            "ci_low": 0.025590945790558317,
+            "ci_high": 0.025590945790558317
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.15635900067643166,
+            "ci_low": 0.15635900067643166,
+            "ci_high": 0.15635900067643166
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "incomplete",
+          "deadline_type": "none",
+          "scenario_id": "S005_mediated_incomplete_none_A10_I1"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 10.0,
+            "ci_low": 10.0,
+            "ci_high": 10.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S022_mediated_incomplete_soft_A10_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 19.0,
+            "ci_low": 19.0,
+            "ci_high": 19.0
+          },
+          "social_welfare_ci": {
+            "mean": 8.514477143300958,
+            "ci_low": 8.514477143300958,
+            "ci_high": 8.514477143300958
+          },
+          "gini_ci": {
+            "mean": 0.06364420346938182,
+            "ci_low": 0.06364420346938182,
+            "ci_high": 0.06364420346938182
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.32094762426496776,
+            "ci_low": 0.32094762426496776,
+            "ci_high": 0.32094762426496776
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "incomplete",
+          "deadline_type": "soft",
+          "scenario_id": "S038_mediated_incomplete_soft_A5_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 13.0,
+            "ci_low": 12.0,
+            "ci_high": 14.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.342920608068812,
+            "ci_low": 4.338045835643345,
+            "ci_high": 4.347795380494278
+          },
+          "gini_ci": {
+            "mean": 0.0625432028918208,
+            "ci_low": 0.059085165160862596,
+            "ci_high": 0.06600124062277901
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.13560549372654673,
+            "ci_low": 0.0,
+            "ci_high": 0.27121098745309347
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "uncertain",
+          "deadline_type": "hard",
+          "scenario_id": "S002_mediated_uncertain_hard_A10_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 3.0,
+            "ci_low": 3.0,
+            "ci_high": 3.0
+          },
+          "social_welfare_ci": {
+            "mean": 9.326101000790095,
+            "ci_low": 9.326101000790095,
+            "ci_high": 9.326101000790095
+          },
+          "gini_ci": {
+            "mean": 0.027709057593626296,
+            "ci_low": 0.027709057593626296,
+            "ci_high": 0.027709057593626296
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "uncertain",
+          "deadline_type": "none",
+          "scenario_id": "S012_mediated_uncertain_none_A3_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 3.0,
+            "ci_low": 3.0,
+            "ci_high": 3.0
+          },
+          "gini_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "uncertain",
+          "deadline_type": "none",
+          "scenario_id": "S014_mediated_uncertain_none_A3_I5"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 2.832797808486721,
+            "ci_low": 2.8147602217432706,
+            "ci_high": 2.8508353952301713
+          },
+          "gini_ci": {
+            "mean": 0.011787925716074121,
+            "ci_low": 0.005908164907645563,
+            "ci_high": 0.01766768652450268
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.09848304606036618,
+            "ci_low": 0.09788203604369344,
+            "ci_high": 0.09908405607703889
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "uncertain",
+          "deadline_type": "none",
+          "scenario_id": "S015_mediated_uncertain_none_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.8668789156158505,
+            "ci_low": 4.8668789156158505,
+            "ci_high": 4.8668789156158505
+          },
+          "gini_ci": {
+            "mean": 0.01154075745791805,
+            "ci_low": 0.01154075745791805,
+            "ci_high": 0.01154075745791805
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      {
+        "key": {
+          "protocol": "mediated",
+          "info_condition": "uncertain",
+          "deadline_type": "soft",
+          "scenario_id": "S018_mediated_uncertain_soft_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.790265634225023,
+            "ci_low": 4.790265634225023,
+            "ci_high": 4.790265634225023
+          },
+          "gini_ci": {
+            "mean": 0.022282226589965592,
+            "ci_low": 0.022282226589965592,
+            "ci_high": 0.022282226589965592
+          },
+          "pareto_efficiency_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "nash_distance_ci": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      }
+    ]
+  }
+}

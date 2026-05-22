@@ -1,0 +1,78 @@
+{
+  "overall": {
+    "n_episodes": 2,
+    "agreement_rate": 1.0,
+    "rounds_ci": {
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0
+    },
+    "social_welfare_ci": {
+      "mean": 4.391573235235567,
+      "ci_low": 4.171702034642271,
+      "ci_high": 4.611444435828863
+    },
+    "gini_ci": {
+      "mean": 0.04099227157070018,
+      "ci_low": 0.021186646517981966,
+      "ci_high": 0.06079789662341839
+    },
+    "pareto_efficiency_ci": {
+      "mean": 0.9053170459415423,
+      "ci_low": 0.8663825835652087,
+      "ci_high": 0.9442515083178759
+    },
+    "nash_distance_ci": {
+      "mean": 0.25658949867436054,
+      "ci_low": 0.12465741704431128,
+      "ci_high": 0.38852158030440975
+    }
+  },
+  "by_group": {
+    "columns": [
+      "protocol",
+      "info_condition",
+      "deadline_type",
+      "scenario_id"
+    ],
+    "rows": [
+      {
+        "key": {
+          "protocol": "alternating_offers",
+          "info_condition": "complete",
+          "deadline_type": "hard",
+          "scenario_id": "S013_alternating_offers_complete_hard_A5_I3"
+        },
+        "stats": {
+          "n_episodes": 2,
+          "agreement_rate": 1.0,
+          "rounds_ci": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "social_welfare_ci": {
+            "mean": 4.391573235235567,
+            "ci_low": 4.171702034642271,
+            "ci_high": 4.611444435828863
+          },
+          "gini_ci": {
+            "mean": 0.04099227157070018,
+            "ci_low": 0.021186646517981966,
+            "ci_high": 0.06079789662341839
+          },
+          "pareto_efficiency_ci": {
+            "mean": 0.9053170459415423,
+            "ci_low": 0.8663825835652087,
+            "ci_high": 0.9442515083178759
+          },
+          "nash_distance_ci": {
+            "mean": 0.25658949867436054,
+            "ci_low": 0.12465741704431128,
+            "ci_high": 0.38852158030440975
+          }
+        }
+      }
+    ]
+  }
+}
